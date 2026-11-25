@@ -51,6 +51,16 @@ payload_map.push({
     toPort: 9021
 });
 payload_map.push({
+    displayTitle: "kstuff-dr (1.15-test2a)",
+    description: "kstuff FPKG enabler — dr. build 1.15-test2a (test build).",
+    fileName: "kstuff-dr-1.15-test2a.elf",
+    author: "EchoStretch, sleirsgoevy, john-tornblom, drakmor (dr. build)",
+    projectSource: "",
+    binarySource: "local copy (~/Downloads/kstuff-dr-1.15-test2a.elf)",
+    version: "1.15-test2a",
+    toPort: 9021
+});
+payload_map.push({
     displayTitle: "YouTube Adblock",
     description: "Ad-blocker payload for the YouTube app. YT Adblocker v0.01.",
     fileName: "yt-adblock.elf",
