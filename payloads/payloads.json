@@ -20,6 +20,7 @@
     "elfldr-ps5.elf",
     "etaHEN-2.5B.bin",
     "etaHEN.elf",
+    "AniketosHEN.elf",
     "onionhen.elf",
     "byepervisor.elf",
     "byepervisor_reborn.elf",
@@ -41,6 +42,7 @@
     "payloadhost-install.elf",
     "relapse-install.elf",
     "relapse-direct-install.elf",
+    "autoldr-install.elf",
     "poopicker-install.elf",
     "yenyen-install.elf",
     "webkit-autoloader-installer.elf",
@@ -49,6 +51,7 @@
     "relapse-direct-install-selfhost.elf",
     "relapse-install-lan.elf",
     "relapse-direct-install-lan.elf",
+    "kstuff-dr-1.15-test2a.elf",
     "yt-adblock.elf"
   ]
 }

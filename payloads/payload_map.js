@@ -220,6 +220,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: "AniketosHEN",
+        description: "All-in-one HEN and Toolbox: shell menu, cheats, themes, DS4 in PS5 games, Bluetooth audio, built-in DNS block, memory debugger, file manager, payload manager.",
+        fileName: "AniketosHEN.elf",
+        author: "Alex0",
+        projectSource: "https://git.etawen.dev/Alex0/AniketosHEN",
+        binarySource: "https://git.etawen.dev/Alex0/AniketosHEN/releases/download/v0.04v/AniketosHEN.elf",
+        version: "0.04v",
+        toPort: 9021
+    },
+    {
         displayTitle: "OnionHEN",
         description: "HEN + Toolbox: injects ShellUI overlays, cheats, and background services.",
         fileName: "onionhen.elf",
@@ -399,8 +409,8 @@ const payload_map = [
         fileName: "ps5upload_v5.41.0.elf",
         author: "phantomptr",
         projectSource: "https://github.com/phantomptr/ps5upload",
-        binarySource: "https://github.com/phantomptr/ps5upload/releases/download/v12.4.23/ps5upload-12.4.23.elf",
-        version: "12.4.23",
+        binarySource: "https://github.com/phantomptr/ps5upload/releases/download/v12.6.13/ps5upload-12.6.13.elf",
+        version: "12.6.13",
         toPort: 9021
     },
     {
@@ -444,6 +454,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: "Autoldr Installer",
+        description: "Installs Autoldr on your home screen — jailbreaks with auto-load from USB/data.",
+        fileName: "autoldr-install.elf",
+        author: "earthonion",
+        projectSource: "https://git.etawen.dev/earthonion/elfldr-autoldr",
+        binarySource: "https://satanic.lol/payloads/payloads/autoldr-install.elf",
+        version: "1.0",
+        toPort: 9021
+    },
+    {
         displayTitle: "poopicker Installer",
         description: "Installs the poopicker app on your home screen (one-time).",
         fileName: "poopicker-install.elf",
@@ -474,17 +494,16 @@ const payload_map = [
         toPort: 9021
     },
 ];
-
 // Entri payload lokal — digabungkan ke payload_map.js oleh server.py (auto-sync).
 // Jangan edit payload_map.js langsung; dia ditimpa dari upstream.
 payload_map.push({
     displayTitle: "nanoDNS",
-    description: "DNS server payload (local ad-block / custom DNS resolver).",
+    description: "DNS server payload (local ad-block / custom DNS resolver) by drakmor.",
     fileName: "nanodns.elf",
-    author: "local",
-    projectSource: "",
-    binarySource: "local build (~/Downloads/nanodns.elf)",
-    version: "1.0",
+    author: "drakmor",
+    projectSource: "https://github.com/drakmor/nanodns",
+    binarySource: "local copy (~/Downloads/nanodns.elf)",
+    version: "0.4",
     toPort: 9021
 });
 payload_map.push({
@@ -493,7 +512,7 @@ payload_map.push({
     fileName: "relapse-install-selfhost.elf",
     author: "earthonion (patched local)",
     projectSource: "https://github.com/earthonion/np-fake-signin",
-    binarySource: "patched from relapse-install.elf (deeplinkUri -> http://192.168.100.10/relapse-menu/, titleId RLPS10011)",
+    binarySource: "patched from relapse-install.elf (deeplinkUri -> https://maldinipunisher.github.io/Relapse/relapse-menu/, titleId RLPS10011)",
     version: "1.0-selfhost",
     toPort: 9021
 });
@@ -503,17 +522,47 @@ payload_map.push({
     fileName: "relapse-direct-install-selfhost.elf",
     author: "earthonion (patched local)",
     projectSource: "https://github.com/earthonion/np-fake-signin",
-    binarySource: "patched from relapse-direct-install.elf (deeplinkUri -> http://192.168.100.10/wobkot/, titleId RLPS10012)",
+    binarySource: "patched from relapse-direct-install.elf (deeplinkUri -> https://maldinipunisher.github.io/Relapse/wobkot/, titleId RLPS10012)",
     version: "1.0-selfhost",
     toPort: 9021
 });
 payload_map.push({
+    displayTitle: "Relapse Installer (LAN)",
+    description: "Home screen app (webview-style) — opens the local Mac server via raw IP (no DNS needed pre-jailbreak).",
+    fileName: "relapse-install-lan.elf",
+    author: "earthonion (patched local)",
+    projectSource: "https://github.com/earthonion/np-fake-signin",
+    binarySource: "patched from relapse-install.elf (deeplinkUri -> http://192.168.100.10/relapse-menu/, titleId RLPS10011)",
+    version: "1.0-lan",
+    toPort: 9021
+});
+payload_map.push({
+    displayTitle: "Relapse Direct (LAN)",
+    description: "Home screen app that runs the exploit directly from the local Mac server via raw IP (no DNS needed).",
+    fileName: "relapse-direct-install-lan.elf",
+    author: "earthonion (patched local)",
+    projectSource: "https://github.com/earthonion/np-fake-signin",
+    binarySource: "patched from relapse-direct-install.elf (deeplinkUri -> http://192.168.100.10/wobkot/, titleId RLPS10012)",
+    version: "1.0-lan",
+    toPort: 9021
+});
+payload_map.push({
+    displayTitle: "kstuff-dr (1.15-test2a)",
+    description: "kstuff FPKG enabler — dr. build 1.15-test2a (test build).",
+    fileName: "kstuff-dr-1.15-test2a.elf",
+    author: "EchoStretch, sleirsgoevy, john-tornblom, drakmor (dr. build)",
+    projectSource: "",
+    binarySource: "local copy (~/Downloads/kstuff-dr-1.15-test2a.elf)",
+    version: "1.15-test2a",
+    toPort: 9021
+});
+payload_map.push({
     displayTitle: "YouTube Adblock",
-    description: "Ad-blocker payload for the YouTube app (local build from ~/Data/adblock_yt).",
+    description: "Ad-blocker payload for the YouTube app. YT Adblocker v0.01.",
     fileName: "yt-adblock.elf",
-    author: "local",
+    author: "maldinipunisher",
     projectSource: "",
     binarySource: "local build (/Users/macbookairm1/Data/adblock_yt/yt-adblock.elf)",
-    version: "1.0",
+    version: "0.01",
     toPort: 9021
 });
