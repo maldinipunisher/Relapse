@@ -2,7 +2,6 @@
   "mandatory": [],
   "optional": [
     "install-prospero-store.elf",
-    "kstuff-lite.elf",
     "shadowmountplus.elf",
     "install_y2jb_relapse_basic.elf",
     "ps5-linux-loader-13.60.elf",
@@ -52,6 +51,7 @@
     "relapse-install-lan.elf",
     "relapse-direct-install-lan.elf",
     "kstuff-dr-1.15-test2a.elf",
-    "yt-adblock.elf"
+    "yt-adblock.elf",
+    "patch-bundle-prospero.elf"
   ]
 }

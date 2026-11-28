@@ -56,6 +56,43 @@ MAP_CACHE = os.path.join(PAYLOADS_DIR, "payload_map.js")
 LOCAL_MAP = os.path.join(PAYLOADS_DIR, "local_payloads.js")
 SYNC_TTL = 300  # detik antar-sync
 
+# Entri payload upstream yang disembunyikan dari menu (file .elf tetap ada).
+EXCLUDE_FILENAMES = {
+    "kstuff-lite.elf",
+}
+
+
+def _strip_excluded(map_src):
+    """Buang entri { ... fileName: "X" ... } dari source payload_map.js."""
+    for name in EXCLUDE_FILENAMES:
+        needle = 'fileName: "%s"' % name
+        while True:
+            idx = map_src.find(needle)
+            if idx == -1:
+                break
+            start = map_src.rfind("{", 0, idx)
+            if start == -1:
+                break
+            depth, end = 0, -1
+            for i in range(start, len(map_src)):
+                if map_src[i] == "{":
+                    depth += 1
+                elif map_src[i] == "}":
+                    depth -= 1
+                    if depth == 0:
+                        end = i + 1
+                        break
+            if end == -1:
+                break
+            # buang koma di belakang blok (biar array tetap valid)
+            after = end
+            while after < len(map_src) and map_src[after] in " \t\r\n":
+                after += 1
+            if after < len(map_src) and map_src[after] == ",":
+                end = after + 1
+            map_src = map_src[:start] + map_src[end:]
+    return map_src
+
 _SSL_CTX = ssl.create_default_context()
 _SSL_CTX.check_hostname = False
 _SSL_CTX.verify_mode = ssl.CERT_NONE
@@ -94,6 +131,8 @@ def sync_payloads(force=False):
     if os.path.exists(LOCAL_MAP):
         with open(LOCAL_MAP, "r", encoding="utf-8") as f:
             merged = src + "\n" + f.read()
+
+    merged = _strip_excluded(merged)
 
     tmp = MAP_CACHE + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:

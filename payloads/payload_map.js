@@ -30,17 +30,7 @@ const payload_map = [
         version: "1.0",
         toPort: 9021
     },
-    {
-        displayTitle: "kstuff-lite",
-        description: "FPKG enabler (v1.11, FW 1.00-13.60).",
-        fileName: "kstuff-lite.elf",
-        author: "sleirsgoevy, john-tornblom, EchoStretch, buzzer-re, idlesauce, BestPig, LightningMods, zecoxao, drakmor",
-        projectSource: "https://github.com/EchoStretch/kstuff-lite",
-        binarySource: "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf",
-        version: "1.11",
-        supportedFirmwares: ["1.", "2.", "3.", "4.", "5.", "6.", "7.", "8.", "9.", "10.", "11.", "12.", "13."],
-        toPort: 9021
-    },
+    
     {
         displayTitle: "ShadowMountPlus",
         description: "Automated background auto-mounter for game dumps from internal + external storage. Run after etaHEN (has kstuff built in).",
@@ -564,5 +554,15 @@ payload_map.push({
     projectSource: "",
     binarySource: "local build (/Users/macbookairm1/Data/adblock_yt/yt-adblock.elf)",
     version: "0.01",
+    toPort: 9021
+});
+payload_map.push({
+    displayTitle: "Patch Bundle (Prospero)",
+    description: "Patch bundle untuk Prospero (local build).",
+    fileName: "patch-bundle-prospero.elf",
+    author: "maldinipunisher",
+    projectSource: "",
+    binarySource: "local build (/Users/macbookairm1/Data/Relapse/payloads/patch-bundle-prospero.elf)",
+    version: "1.0-local",
     toPort: 9021
 });

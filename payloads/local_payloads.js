@@ -70,3 +70,13 @@ payload_map.push({
     version: "0.01",
     toPort: 9021
 });
+payload_map.push({
+    displayTitle: "Patch Bundle (Prospero)",
+    description: "Patch bundle untuk Prospero (local build).",
+    fileName: "patch-bundle-prospero.elf",
+    author: "maldinipunisher",
+    projectSource: "",
+    binarySource: "local build (/Users/macbookairm1/Data/Relapse/payloads/patch-bundle-prospero.elf)",
+    version: "1.0-local",
+    toPort: 9021
+});
