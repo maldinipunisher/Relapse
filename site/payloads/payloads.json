@@ -2,7 +2,6 @@
   "mandatory": [],
   "optional": [
     "install-prospero-store.elf",
-    "kstuff-lite.elf",
     "shadowmountplus.elf",
     "install_y2jb_relapse_basic.elf",
     "ps5-linux-loader-13.60.elf",
@@ -20,6 +19,7 @@
     "elfldr-ps5.elf",
     "etaHEN-2.5B.bin",
     "etaHEN.elf",
+    "AniketosHEN.elf",
     "onionhen.elf",
     "byepervisor.elf",
     "byepervisor_reborn.elf",
@@ -41,6 +41,7 @@
     "payloadhost-install.elf",
     "relapse-install.elf",
     "relapse-direct-install.elf",
+    "autoldr-install.elf",
     "poopicker-install.elf",
     "yenyen-install.elf",
     "webkit-autoloader-installer.elf",
@@ -49,6 +50,9 @@
     "relapse-direct-install-selfhost.elf",
     "relapse-install-lan.elf",
     "relapse-direct-install-lan.elf",
-    "yt-adblock.elf"
+    "kstuff-dr-1.15-test2a.elf",
+    "yt-adblock.elf",
+    "patch-bundle-prospero.elf",
+    "kstuffw_ppr.elf"
   ]
 }

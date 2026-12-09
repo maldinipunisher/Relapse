@@ -30,17 +30,7 @@ const payload_map = [
         version: "1.0",
         toPort: 9021
     },
-    {
-        displayTitle: "kstuff-lite",
-        description: "FPKG enabler (v1.11, FW 1.00-13.60).",
-        fileName: "kstuff-lite.elf",
-        author: "sleirsgoevy, john-tornblom, EchoStretch, buzzer-re, idlesauce, BestPig, LightningMods, zecoxao, drakmor",
-        projectSource: "https://github.com/EchoStretch/kstuff-lite",
-        binarySource: "https://github.com/EchoStretch/kstuff-lite/releases/download/v1.11/kstuff.elf",
-        version: "1.11",
-        supportedFirmwares: ["1.", "2.", "3.", "4.", "5.", "6.", "7.", "8.", "9.", "10.", "11.", "12.", "13."],
-        toPort: 9021
-    },
+    
     {
         displayTitle: "ShadowMountPlus",
         description: "Automated background auto-mounter for game dumps from internal + external storage. Run after etaHEN (has kstuff built in).",
@@ -217,6 +207,16 @@ const payload_map = [
         projectSource: "https://github.com/GronedWaffel/etahen-11.00-13.60",
         binarySource: "https://github.com/GronedWaffel/etahen-11.00-13.60/releases/download/v2.5B-unified.1/etaHEN-11.00-13.60.elf",
         version: "2.5B-unified.1",
+        toPort: 9021
+    },
+    {
+        displayTitle: "AniketosHEN",
+        description: "All-in-one HEN and Toolbox: shell menu, cheats, themes, DS4 in PS5 games, Bluetooth audio, built-in DNS block, memory debugger, file manager, payload manager.",
+        fileName: "AniketosHEN.elf",
+        author: "Alex0",
+        projectSource: "https://git.etawen.dev/Alex0/AniketosHEN",
+        binarySource: "https://git.etawen.dev/Alex0/AniketosHEN/releases/download/v0.04v/AniketosHEN.elf",
+        version: "0.04v",
         toPort: 9021
     },
     {
@@ -399,8 +399,8 @@ const payload_map = [
         fileName: "ps5upload_v5.41.0.elf",
         author: "phantomptr",
         projectSource: "https://github.com/phantomptr/ps5upload",
-        binarySource: "https://github.com/phantomptr/ps5upload/releases/download/v12.4.23/ps5upload-12.4.23.elf",
-        version: "12.4.23",
+        binarySource: "https://github.com/phantomptr/ps5upload/releases/download/v12.6.13/ps5upload-12.6.13.elf",
+        version: "12.6.13",
         toPort: 9021
     },
     {
@@ -444,6 +444,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: "Autoldr Installer",
+        description: "Installs Autoldr on your home screen — jailbreaks with auto-load from USB/data.",
+        fileName: "autoldr-install.elf",
+        author: "earthonion",
+        projectSource: "https://git.etawen.dev/earthonion/elfldr-autoldr",
+        binarySource: "https://satanic.lol/payloads/payloads/autoldr-install.elf",
+        version: "1.0",
+        toPort: 9021
+    },
+    {
         displayTitle: "poopicker Installer",
         description: "Installs the poopicker app on your home screen (one-time).",
         fileName: "poopicker-install.elf",
@@ -474,7 +484,6 @@ const payload_map = [
         toPort: 9021
     },
 ];
-
 // Entri payload lokal — digabungkan ke payload_map.js oleh server.py (auto-sync).
 // Jangan edit payload_map.js langsung; dia ditimpa dari upstream.
 payload_map.push({
@@ -528,6 +537,16 @@ payload_map.push({
     toPort: 9021
 });
 payload_map.push({
+    displayTitle: "kstuff-dr (1.15-test2a)",
+    description: "kstuff FPKG enabler — dr. build 1.15-test2a (test build).",
+    fileName: "kstuff-dr-1.15-test2a.elf",
+    author: "EchoStretch, sleirsgoevy, john-tornblom, drakmor (dr. build)",
+    projectSource: "",
+    binarySource: "local copy (~/Downloads/kstuff-dr-1.15-test2a.elf)",
+    version: "1.15-test2a",
+    toPort: 9021
+});
+payload_map.push({
     displayTitle: "YouTube Adblock",
     description: "Ad-blocker payload for the YouTube app. YT Adblocker v0.01.",
     fileName: "yt-adblock.elf",
@@ -535,5 +554,25 @@ payload_map.push({
     projectSource: "",
     binarySource: "local build (/Users/macbookairm1/Data/adblock_yt/yt-adblock.elf)",
     version: "0.01",
+    toPort: 9021
+});
+payload_map.push({
+    displayTitle: "Patch Bundle (Prospero)",
+    description: "Patch bundle untuk Prospero (local build).",
+    fileName: "patch-bundle-prospero.elf",
+    author: "maldinipunisher",
+    projectSource: "",
+    binarySource: "local build (/Users/macbookairm1/Data/Relapse/payloads/patch-bundle-prospero.elf)",
+    version: "1.0-local",
+    toPort: 9021
+});
+payload_map.push({
+    displayTitle: "kstuff-NG (v1.04)",
+    description: "kstuff FPKG enabler — Kstuff-NG v1.04 by drakmor (ppr build, latest release).",
+    fileName: "kstuffw_ppr.elf",
+    author: "drakmor (Kstuff-NG)",
+    projectSource: "",
+    binarySource: "local copy (~/Downloads/kstuff_ppr.elf)",
+    version: "1.04",
     toPort: 9021
 });

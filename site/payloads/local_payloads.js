@@ -51,6 +51,16 @@ payload_map.push({
     toPort: 9021
 });
 payload_map.push({
+    displayTitle: "kstuff-dr (1.15-test2a)",
+    description: "kstuff FPKG enabler — dr. build 1.15-test2a (test build).",
+    fileName: "kstuff-dr-1.15-test2a.elf",
+    author: "EchoStretch, sleirsgoevy, john-tornblom, drakmor (dr. build)",
+    projectSource: "",
+    binarySource: "local copy (~/Downloads/kstuff-dr-1.15-test2a.elf)",
+    version: "1.15-test2a",
+    toPort: 9021
+});
+payload_map.push({
     displayTitle: "YouTube Adblock",
     description: "Ad-blocker payload for the YouTube app. YT Adblocker v0.01.",
     fileName: "yt-adblock.elf",
@@ -58,5 +68,25 @@ payload_map.push({
     projectSource: "",
     binarySource: "local build (/Users/macbookairm1/Data/adblock_yt/yt-adblock.elf)",
     version: "0.01",
+    toPort: 9021
+});
+payload_map.push({
+    displayTitle: "Patch Bundle (Prospero)",
+    description: "Patch bundle untuk Prospero (local build).",
+    fileName: "patch-bundle-prospero.elf",
+    author: "maldinipunisher",
+    projectSource: "",
+    binarySource: "local build (/Users/macbookairm1/Data/Relapse/payloads/patch-bundle-prospero.elf)",
+    version: "1.0-local",
+    toPort: 9021
+});
+payload_map.push({
+    displayTitle: "kstuff-NG (v1.04)",
+    description: "kstuff FPKG enabler — Kstuff-NG v1.04 by drakmor (ppr build, latest release).",
+    fileName: "kstuffw_ppr.elf",
+    author: "drakmor (Kstuff-NG)",
+    projectSource: "",
+    binarySource: "local copy (~/Downloads/kstuff_ppr.elf)",
+    version: "1.04",
     toPort: 9021
 });

@@ -80,3 +80,13 @@ payload_map.push({
     version: "1.0-local",
     toPort: 9021
 });
+payload_map.push({
+    displayTitle: "kstuff-NG (v1.04)",
+    description: "kstuff FPKG enabler — Kstuff-NG v1.04 by drakmor (ppr build, latest release).",
+    fileName: "kstuffw_ppr.elf",
+    author: "drakmor (Kstuff-NG)",
+    projectSource: "",
+    binarySource: "local copy (~/Downloads/kstuff_ppr.elf)",
+    version: "1.04",
+    toPort: 9021
+});

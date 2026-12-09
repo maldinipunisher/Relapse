@@ -52,6 +52,7 @@
     "relapse-direct-install-lan.elf",
     "kstuff-dr-1.15-test2a.elf",
     "yt-adblock.elf",
-    "patch-bundle-prospero.elf"
+    "patch-bundle-prospero.elf",
+    "kstuffw_ppr.elf"
   ]
 }
